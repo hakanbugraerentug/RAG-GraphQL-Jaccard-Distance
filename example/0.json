@@ -1,0 +1,1922 @@
+query {
+  users {
+    id
+    name
+  }
+}
+
+query {
+  posts {
+    id
+    title
+    content
+  }
+}
+
+query {
+  products {
+    id
+    name
+    price
+  }
+}
+
+query {
+  orders {
+    id
+    total
+    createdAt
+  }
+}
+
+query {
+  categories {
+    id
+    title
+  }
+}
+
+query {
+  comments {
+    id
+    text
+    authorId
+  }
+}
+
+query {
+  books {
+    id
+    title
+    author
+  }
+}
+
+query {
+  movies {
+    id
+    title
+    releaseYear
+  }
+}
+
+query {
+  albums {
+    id
+    title
+    artist
+  }
+}
+
+query {
+  employees {
+    id
+    firstName
+    lastName
+    department
+  }
+}
+
+query {
+  customers {
+    id
+    name
+    email
+  }
+}
+
+query {
+  reviews {
+    id
+    rating
+    comment
+  }
+}
+
+query {
+  tasks {
+    id
+    title
+    completed
+  }
+}
+
+query {
+  messages {
+    id
+    text
+    senderId
+    receiverId
+  }
+}
+
+query {
+  teams {
+    id
+    name
+    membersCount
+  }
+}
+
+query {
+  invoices {
+    id
+    amount
+    status
+  }
+}
+
+query {
+  events {
+    id
+    title
+    date
+  }
+}
+
+query {
+  tickets {
+    id
+    seatNumber
+    price
+  }
+}
+
+query {
+  notifications {
+    id
+    message
+    read
+  }
+}
+
+query {
+  logs {
+    id
+    action
+    timestamp
+  }
+}
+
+query {
+  projects {
+    id
+    name
+    progress
+  }
+}
+
+query {
+  sessions {
+    id
+    userId
+    active
+  }
+}
+
+query {
+  vehicles {
+    id
+    model
+    year
+  }
+}
+
+query {
+  addresses {
+    id
+    street
+    city
+  }
+}
+
+query {
+  suppliers {
+    id
+    name
+    contactNumber
+  }
+}
+
+query {
+  stores {
+    id
+    name
+    location
+  }
+}
+
+query {
+  branches {
+    id
+    name
+    manager
+  }
+}
+
+query {
+  roles {
+    id
+    name
+    permissions
+  }
+}
+
+query {
+  permissions {
+    id
+    code
+    description
+  }
+}
+
+query {
+  discounts {
+    id
+    percentage
+    validUntil
+  }
+}
+
+query {
+  shipments {
+    id
+    trackingNumber
+    status
+  }
+}
+
+query {
+  deliveries {
+    id
+    courier
+    deliveredAt
+  }
+}
+
+query {
+  suppliers(filter: { country: "Germany" }) {
+    id
+    name
+  }
+}
+
+query {
+  users(filter: { active: true }) {
+    id
+    name
+    email
+  }
+}
+
+query {
+  posts(limit: 5) {
+    id
+    title
+  }
+}
+
+query {
+  products(sortBy: PRICE_DESC) {
+    id
+    name
+    price
+  }
+}
+
+query {
+  books(author: "Orwell") {
+    id
+    title
+  }
+}
+
+query {
+  movies(year: 2024) {
+    id
+    title
+  }
+}
+
+query {
+  albums(artist: "Adele") {
+    id
+    title
+  }
+}
+
+query {
+  employees(department: "Engineering") {
+    id
+    firstName
+  }
+}
+
+query {
+  customers(city: "London") {
+    id
+    name
+  }
+}
+
+query {
+  reviews(rating_gte: 4) {
+    id
+    comment
+  }
+}
+
+query {
+  orders(status: "SHIPPED") {
+    id
+    total
+  }
+}
+
+query {
+  categories(parentId: 2) {
+    id
+    title
+  }
+}
+
+query {
+  tasks(completed: false) {
+    id
+    title
+  }
+}
+
+query {
+  projects(progress_gt: 80) {
+    id
+    name
+  }
+}
+
+query {
+  notifications(read: false) {
+    id
+    message
+  }
+}
+
+query {
+  logs(action: "LOGIN") {
+    id
+    timestamp
+  }
+}
+
+query {
+  vehicles(year_gt: 2020) {
+    id
+    model
+  }
+}
+
+query {
+  addresses(city: "Paris") {
+    id
+    street
+  }
+}
+
+query {
+  users {
+    id
+    name
+    posts {
+      id
+      title
+    }
+  }
+}
+
+query {
+  posts {
+    id
+    title
+    comments {
+      id
+      text
+    }
+  }
+}
+
+query {
+  products {
+    id
+    name
+    reviews {
+      id
+      rating
+    }
+  }
+}
+
+query {
+  authors {
+    id
+    name
+    books {
+      id
+      title
+    }
+  }
+}
+
+query {
+  departments {
+    id
+    name
+    employees {
+      id
+      firstName
+    }
+  }
+}
+
+query {
+  teams {
+    id
+    name
+    members {
+      id
+      name
+    }
+  }
+}
+
+query {
+  organizations {
+    id
+    name
+    branches {
+      id
+      name
+    }
+  }
+}
+
+query {
+  schools {
+    id
+    name
+    students {
+      id
+      name
+    }
+  }
+}
+
+query {
+  universities {
+    id
+    name
+    faculties {
+      id
+      title
+    }
+  }
+}
+
+query {
+  events {
+    id
+    title
+    attendees {
+      id
+      name
+    }
+  }
+}
+
+query {
+  posts {
+    id
+    title
+    author {
+      id
+      name
+    }
+  }
+}
+
+query {
+  orders {
+    id
+    total
+    customer {
+      id
+      name
+    }
+  }
+}
+
+query {
+  invoices {
+    id
+    amount
+    order {
+      id
+      total
+    }
+  }
+}
+
+query {
+  shipments {
+    id
+    trackingNumber
+    order {
+      id
+      status
+    }
+  }
+}
+
+query {
+  deliveries {
+    id
+    courier
+    address {
+      city
+      street
+    }
+  }
+}
+
+query {
+  comments {
+    id
+    text
+    post {
+      id
+      title
+    }
+  }
+}
+
+query {
+  products {
+    id
+    name
+    category {
+      id
+      title
+    }
+  }
+}
+
+query {
+  orders {
+    id
+    total
+    items {
+      product {
+        id
+        name
+      }
+      quantity
+    }
+  }
+}
+
+query {
+  cart {
+    id
+    items {
+      product {
+        name
+        price
+      }
+      quantity
+    }
+  }
+}
+
+query {
+  user(id: 1) {
+    id
+    name
+    friends {
+      id
+      name
+    }
+  }
+}
+
+query {
+  product(id: 5) {
+    id
+    name
+    related {
+      id
+      name
+    }
+  }
+}
+
+query {
+  company(id: 3) {
+    id
+    name
+    employees {
+      id
+      name
+    }
+  }
+}
+
+query {
+  course(id: 7) {
+    id
+    title
+    students {
+      id
+      name
+    }
+  }
+}
+
+query {
+  library {
+    id
+    name
+    books {
+      id
+      title
+      author
+    }
+  }
+}
+
+query {
+  project(id: 4) {
+    id
+    name
+    milestones {
+      id
+      title
+      completed
+    }
+  }
+}
+
+query {
+  dashboard {
+    stats {
+      users
+      orders
+      revenue
+    }
+  }
+}
+
+query {
+  analytics {
+    dailyVisits
+    conversionRate
+  }
+}
+
+query {
+  systemStatus {
+    uptime
+    load
+  }
+}
+
+query {
+  settings {
+    theme
+    language
+  }
+}
+
+query {
+  profile {
+    id
+    username
+    preferences {
+      notifications
+      darkMode
+    }
+  }
+}
+
+query {
+  searchProducts(keyword: "laptop") {
+    id
+    name
+    price
+  }
+}
+
+query {
+  searchUsers(name: "John") {
+    id
+    name
+  }
+}
+
+query {
+  report(dateRange: { start: "2025-01-01", end: "2025-10-01" }) {
+    revenue
+    users
+  }
+}
+
+query {
+  transactions(currency: "USD", limit: 10) {
+    id
+    amount
+    date
+  }
+}
+
+query {
+  weather(city: "Berlin") {
+    temperature
+    humidity
+  }
+}
+
+query {
+  stock(symbol: "AAPL") {
+    price
+    change
+  }
+}
+
+query {
+  flight(id: "LH123") {
+    departure
+    arrival
+  }
+}
+
+query {
+  hotel(id: 9) {
+    name
+    rooms {
+      number
+      available
+    }
+  }
+}
+
+query {
+  music(genre: "rock") {
+    title
+    artist
+  }
+}
+
+query {
+  articles(category: "technology") {
+    id
+    title
+  }
+}
+
+query {
+  videos(tag: "education") {
+    id
+    title
+    views
+  }
+}
+
+query {
+  podcasts(language: "en") {
+    id
+    title
+    host
+  }
+}
+
+query {
+  recipes(ingredient: "chicken") {
+    id
+    title
+    time
+  }
+}
+
+query {
+  games(platform: "pc") {
+    id
+    name
+  }
+}
+
+query {
+  forums(topic: "graphql") {
+    id
+    title
+    posts {
+      id
+      content
+    }
+  }
+}
+
+query {
+  appMetrics {
+    activeUsers
+    avgSessionTime
+  }
+}
+
+query {
+  getServerInfo {
+    name
+    region
+    status
+  }
+}
+
+query {
+  auditLogs(limit: 5) {
+    id
+    action
+    timestamp
+  }
+}
+
+query {
+  exportData(type: "orders", format: "csv") {
+    url
+  }
+}
+
+query {
+  version {
+    number
+    releaseDate
+  }
+}
+
+
+query {
+  users(filter: { age_gte: 18, country_eq: "Turkey" }) {
+    id
+    name
+    age
+  }
+}
+
+query {
+  orders(filter: { total_gte: 100, total_lte: 500 }) {
+    id
+    total
+    createdAt
+  }
+}
+
+query {
+  products(filter: { name_contains: "phone", price_lte: 2000 }) {
+    id
+    name
+    price
+  }
+}
+
+query {
+  posts(filter: { title_contains: "GraphQL", createdAt_gte: "2025-01-01" }) {
+    id
+    title
+    createdAt
+  }
+}
+
+query {
+  events(filter: { date_gte: "2025-05-01", date_lte: "2025-05-31" }) {
+    id
+    title
+    date
+  }
+}
+
+query {
+  users(filter: { registeredAt_gte: "2024-12-01", registeredAt_lte: "2025-01-31" }) {
+    id
+    name
+  }
+}
+
+query {
+  sales(filter: { region_eq: "EMEA", amount_gte: 5000 }) {
+    id
+    region
+    amount
+    date
+  }
+}
+
+query {
+  inventory(filter: { quantity_lte: 10 }) {
+    id
+    productName
+    quantity
+  }
+}
+
+query {
+  reviews(filter: { rating_gte: 4, comment_contains: "quality" }) {
+    id
+    rating
+    comment
+  }
+}
+
+query {
+  employees(filter: { hireDate_gte: "2020-01-01", hireDate_lte: "2023-12-31" }) {
+    id
+    firstName
+    hireDate
+  }
+}
+
+query {
+  metrics(filter: { timestamp_gte: "2025-10-01T00:00:00Z", timestamp_lte: "2025-10-30T23:59:59Z" }) {
+    timestamp
+    cpuUsage
+    memoryUsage
+  }
+}
+
+query {
+  temperatureReadings(filter: { date_gte: "2025-01-01", date_lte: "2025-01-07" }) {
+    date
+    avgTemp
+    maxTemp
+  }
+}
+
+query {
+  logs(filter: { level_eq: "ERROR", createdAt_gte: "2025-10-01" }) {
+    id
+    message
+    level
+    createdAt
+  }
+}
+
+query {
+  sessions(filter: { active_eq: true, lastActive_lte: "2025-10-29T23:00:00Z" }) {
+    id
+    userId
+    lastActive
+  }
+}
+
+query {
+  weather(filter: { city_eq: "Berlin", recordedAt_gte: "2025-06-01" }) {
+    city
+    temperature
+    recordedAt
+  }
+}
+
+query {
+  transactions(filter: { amount_gte: 1000, date_lte: "2025-09-01" }) {
+    id
+    amount
+    date
+  }
+}
+
+query {
+  analytics(filter: { date_gte: "2025-01-01", date_lte: "2025-12-31" }) {
+    date
+    visitors
+    conversionRate
+  }
+}
+
+query {
+  alerts(filter: { severity_eq: "HIGH", createdAt_gte: "2025-10-15" }) {
+    id
+    message
+    severity
+  }
+}
+
+query {
+  payments(filter: { status_eq: "COMPLETED", completedAt_lte: "2025-10-25" }) {
+    id
+    amount
+    completedAt
+  }
+}
+
+query {
+  invoices(filter: { dueDate_lte: "2025-11-01", paid_eq: false }) {
+    id
+    total
+    dueDate
+  }
+}
+
+query {
+  customers(filter: { name_contains: "Inc", createdAt_gte: "2024-05-01" }) {
+    id
+    name
+  }
+}
+
+query {
+  messages(filter: { sentAt_gte: "2025-10-01T00:00:00Z", senderId_eq: 5 }) {
+    id
+    text
+    sentAt
+  }
+}
+
+query {
+  tickets(filter: { priority_eq: "CRITICAL", updatedAt_lte: "2025-10-29T23:59:59Z" }) {
+    id
+    subject
+    priority
+  }
+}
+
+query {
+  sensors(filter: { temperature_gte: 50, recordedAt_gte: "2025-08-01T00:00:00Z" }) {
+    id
+    temperature
+    recordedAt
+  }
+}
+
+query {
+  priceHistory(filter: { symbol_eq: "AAPL", timestamp_gte: "2025-09-01" }) {
+    timestamp
+    open
+    close
+  }
+}
+
+query {
+  websiteVisits(filter: { url_contains: "/shop", timestamp_gte: "2025-10-01" }) {
+    url
+    timestamp
+    userId
+  }
+}
+
+query {
+  cpuMetrics(filter: { hostname_eq: "server-1", timestamp_lte: "2025-10-29T12:00:00Z" }) {
+    timestamp
+    cpuUsage
+  }
+}
+
+query {
+  energyUsage(filter: { device_eq: "HVAC", date_gte: "2025-07-01", date_lte: "2025-07-31" }) {
+    date
+    kWh
+  }
+}
+
+query {
+  shipmentTracking(filter: { status_eq: "IN_TRANSIT", updatedAt_gte: "2025-10-25" }) {
+    id
+    trackingNumber
+    updatedAt
+  }
+}
+
+query {
+  attendance(filter: { date_gte: "2025-09-01", date_lte: "2025-09-30", status_eq: "PRESENT" }) {
+    userId
+    date
+  }
+}
+
+query {
+  maintenanceLogs(filter: { machine_eq: "Generator", date_gte: "2025-06-01" }) {
+    id
+    action
+    date
+  }
+}
+
+query {
+  tradingData(filter: { volume_gte: 100000, timestamp_gte: "2025-10-01" }) {
+    timestamp
+    symbol
+    price
+  }
+}
+
+query {
+  activity(filter: { userId_eq: 42, occurredAt_gte: "2025-10-01T00:00:00Z" }) {
+    id
+    type
+    occurredAt
+  }
+}
+
+query {
+  emails(filter: { subject_contains: "invoice", sentAt_gte: "2025-09-01" }) {
+    id
+    subject
+    sentAt
+  }
+}
+
+query {
+  backups(filter: { createdAt_lte: "2025-10-20", size_gte: 100 }) {
+    id
+    createdAt
+    size
+  }
+}
+
+query {
+  appSessions(filter: { startedAt_gte: "2025-10-25T00:00:00Z", endedAt_lte: "2025-10-30T23:59:00Z" }) {
+    id
+    duration
+  }
+}
+
+query {
+  uptimeReports(filter: { region_eq: "US", date_gte: "2025-09-01" }) {
+    date
+    uptimePercentage
+  }
+}
+
+query {
+  humidityReadings(filter: { value_gte: 70, timestamp_lte: "2025-10-15T18:00:00Z" }) {
+    id
+    value
+    timestamp
+  }
+}
+
+query {
+  downloads(filter: { fileType_eq: "pdf", downloadedAt_gte: "2025-08-01" }) {
+    id
+    fileName
+    downloadedAt
+  }
+}
+
+query {
+  productViews(filter: { viewedAt_gte: "2025-10-01", country_eq: "USA" }) {
+    productId
+    viewedAt
+  }
+}
+
+query {
+  apiRequests(filter: { endpoint_contains: "/login", timestamp_gte: "2025-10-29T00:00:00Z" }) {
+    id
+    endpoint
+    timestamp
+  }
+}
+
+query {
+  shipmentDelays(filter: { delayMinutes_gte: 30, reportedAt_gte: "2025-09-15" }) {
+    id
+    route
+    delayMinutes
+  }
+}
+
+query {
+  dataPoints(filter: { metric_eq: "temperature", time_gte: "2025-10-01T00:00:00Z", time_lte: "2025-10-30T00:00:00Z" }) {
+    time
+    value
+  }
+}
+
+query {
+  networkTraffic(filter: { bytes_gte: 1000000, timestamp_gte: "2025-10-28T00:00:00Z" }) {
+    timestamp
+    bytes
+    source
+  }
+}
+
+query {
+  machineStatus(filter: { status_eq: "DOWN", checkedAt_gte: "2025-10-29T00:00:00Z" }) {
+    machineId
+    status
+    checkedAt
+  }
+}
+
+query {
+  portfolioHistory(filter: { accountId_eq: 12, date_gte: "2025-05-01" }) {
+    date
+    balance
+  }
+}
+
+query {
+  rainfallData(filter: { region_eq: "Istanbul", date_gte: "2025-01-01", date_lte: "2025-03-01" }) {
+    date
+    mm
+  }
+}
+
+query {
+  vehicleTrips(filter: { startTime_gte: "2025-10-01T00:00:00Z", duration_gte: 30 }) {
+    id
+    startTime
+    duration
+  }
+}
+
+query {
+  airQuality(filter: { city_eq: "Paris", measuredAt_gte: "2025-09-01T00:00:00Z" }) {
+    measuredAt
+    pm25
+    pm10
+  }
+}
+
+query {
+  cpuLoadTimeseries(filter: { hostname_eq: "db-server", timestamp_gte: "2025-10-01T00:00:00Z", timestamp_lte: "2025-10-29T23:59:59Z" }) {
+    timestamp
+    load1m
+    load5m
+  }
+}
+
+query {
+  temperatureTrends(filter: { city_eq: "Tokyo", date_gte: "2025-08-01", date_lte: "2025-10-01" }) {
+    date
+    avgTemp
+    maxTemp
+    minTemp
+  }
+}
+
+
+query {
+  users(where: { name_contains: "Ali", age_gte: 25 }) {
+    id
+    name
+    age
+  }
+}
+
+query {
+  posts(where: { title_contains: "GraphQL", author: { name_eq: "John" } }) {
+    id
+    title
+    author {
+      name
+    }
+  }
+}
+
+query {
+  products(where: { price_lte: 1500, category: { name_eq: "Electronics" } }) {
+    id
+    name
+    price
+  }
+}
+
+query {
+  orders(where: { total_gte: 500, customer: { city_eq: "Berlin" } }) {
+    id
+    total
+    customer {
+      name
+      city
+    }
+  }
+}
+
+query {
+  books(where: { publishedAt_gte: "2020-01-01", author: { country_eq: "UK" } }) {
+    id
+    title
+    author {
+      name
+    }
+  }
+}
+
+query {
+  reviews(where: { rating_gte: 4, product: { name_contains: "Laptop" } }) {
+    id
+    rating
+    comment
+  }
+}
+
+query {
+  users(where: { roles_some: { name_eq: "Admin" } }) {
+    id
+    name
+    roles {
+      name
+    }
+  }
+}
+
+query {
+  projects(where: { tasks_some: { completed_eq: false } }) {
+    id
+    name
+    progress
+  }
+}
+
+query {
+  employees(where: { department: { name_eq: "Engineering" }, hireDate_gte: "2022-01-01" }) {
+    id
+    name
+    hireDate
+  }
+}
+
+query {
+  invoices(where: { dueDate_lte: "2025-11-01", paid_eq: false }) {
+    id
+    total
+    dueDate
+  }
+}
+
+query {
+  customers(where: { orders_some: { total_gte: 1000 } }) {
+    id
+    name
+  }
+}
+
+query {
+  devices(where: { metrics_some: { temperature_gte: 60 } }) {
+    id
+    name
+  }
+}
+
+query {
+  tickets(where: { status_eq: "OPEN", comments_some: { author: { name_eq: "Jane" } } }) {
+    id
+    subject
+    status
+  }
+}
+
+query {
+  warehouses(where: { inventory_every: { quantity_lte: 50 } }) {
+    id
+    name
+  }
+}
+
+query {
+  users(where: { posts_some: { createdAt_gte: "2025-10-01" } }) {
+    id
+    name
+  }
+}
+
+query {
+  posts(where: { comments_some: { createdAt_gte: "2025-09-01", text_contains: "bug" } }) {
+    id
+    title
+  }
+}
+
+query {
+  analytics(where: { metrics_some: { name_eq: "clicks", value_gte: 1000 } }) {
+    id
+    date
+  }
+}
+
+query {
+  alerts(where: { createdAt_gte: "2025-10-15", severity_in: ["HIGH", "CRITICAL"] }) {
+    id
+    message
+  }
+}
+
+query {
+  payments(where: { method_eq: "CREDIT_CARD", completedAt_gte: "2025-10-20" }) {
+    id
+    amount
+    completedAt
+  }
+}
+
+query {
+  weatherReports(where: { city_eq: "Istanbul", date_gte: "2025-08-01", date_lte: "2025-09-01" }) {
+    city
+    avgTemp
+  }
+}
+
+query {
+  activities(where: { user: { name_contains: "Mehmet" }, occurredAt_gte: "2025-09-01T00:00:00Z" }) {
+    id
+    type
+  }
+}
+
+query {
+  posts(where: { tags_some: { name_eq: "tech" } }) {
+    id
+    title
+    tags {
+      name
+    }
+  }
+}
+
+query {
+  authors(where: { books_some: { title_contains: "AI" } }) {
+    id
+    name
+  }
+}
+
+query {
+  servers(where: { metrics_some: { cpuUsage_gte: 80 }, region_eq: "eu-west-1" }) {
+    id
+    hostname
+  }
+}
+
+query {
+  events(where: { attendees_some: { name_contains: "John" }, date_gte: "2025-10-01" }) {
+    id
+    title
+  }
+}
+
+query {
+  organizations(where: { members_some: { active_eq: true, joinedAt_gte: "2024-01-01" } }) {
+    id
+    name
+  }
+}
+
+query {
+  logs(where: { level_eq: "ERROR", timestamp_gte: "2025-10-25T00:00:00Z" }) {
+    id
+    message
+  }
+}
+
+query {
+  metrics(where: { timestamp_in: ["2025-10-28T12:00:00Z", "2025-10-29T12:00:00Z"] }) {
+    timestamp
+    cpu
+  }
+}
+
+query {
+  users(where: { sessions_some: { active_eq: true, lastActive_gte: "2025-10-28T00:00:00Z" } }) {
+    id
+    name
+  }
+}
+
+query {
+  orders(where: { items_every: { product: { category: { name_eq: "Food" } } } }) {
+    id
+    total
+  }
+}
+
+query {
+  classrooms(where: { students_some: { age_gte: 18, city_eq: "Ankara" } }) {
+    id
+    name
+  }
+}
+
+query {
+  dashboards(where: { widgets_some: { type_eq: "chart", updatedAt_gte: "2025-10-01" } }) {
+    id
+    title
+  }
+}
+
+query {
+  blogs(where: { posts_some: { comments_some: { text_contains: "great" } } }) {
+    id
+    name
+  }
+}
+
+query {
+  companies(where: { employees_some: { salary_gte: 100000 } }) {
+    id
+    name
+  }
+}
+
+query {
+  powerStations(where: { sensors_some: { reading_gte: 500, recordedAt_gte: "2025-09-15" } }) {
+    id
+    name
+  }
+}
+
+query {
+  apps(where: { logs_some: { severity_eq: "ERROR", createdAt_gte: "2025-10-29" } }) {
+    id
+    name
+  }
+}
+
+query {
+  students(where: { grades_some: { subject_eq: "Math", score_gte: 85 } }) {
+    id
+    name
+  }
+}
+
+query {
+  tickets(where: { createdAt_gte: "2025-09-01", comments_every: { text_contains: "urgent" } }) {
+    id
+    subject
+  }
+}
+
+query {
+  musicTracks(where: { artists_some: { name_contains: "Taylor" }, releaseDate_gte: "2020-01-01" }) {
+    id
+    title
+  }
+}
+
+query {
+  chatRooms(where: { messages_some: { text_contains: "meeting", sentAt_gte: "2025-10-29T00:00:00Z" } }) {
+    id
+    name
+  }
+}
+
+query {
+  systemEvents(where: { type_eq: "login", createdAt_gte: "2025-10-25T00:00:00Z" }) {
+    id
+    type
+  }
+}
+
+query {
+  ecommerceStats(where: { date_gte: "2025-10-01", metrics_some: { name_eq: "revenue", value_gte: 10000 } }) {
+    id
+    date
+  }
+}
+
+query {
+  meetings(where: { participants_some: { name_contains: "Ali" }, startTime_gte: "2025-11-01T09:00:00Z" }) {
+    id
+    title
+  }
+}
+
+query {
+  networkDevices(where: { logs_some: { severity_eq: "WARNING", createdAt_gte: "2025-10-20" } }) {
+    id
+    ip
+  }
+}
+
+query {
+  deliveries(where: { route: { city_eq: "London" }, completedAt_lte: "2025-10-30T23:59:59Z" }) {
+    id
+    status
+  }
+}
+
+query {
+  appUsage(where: { user: { country_eq: "USA" }, timestamp_gte: "2025-10-01T00:00:00Z" }) {
+    id
+    duration
+  }
+}
+
+query {
+  energyReadings(where: { meterId_eq: "MTR123", recordedAt_gte: "2025-09-01", recordedAt_lte: "2025-10-01" }) {
+    recordedAt
+    kWh
+  }
+}
+
+query {
+  airSensors(where: { data_some: { co2_gte: 400, recordedAt_gte: "2025-10-10" } }) {
+    id
+    name
+  }
+}
+
+query {
+  products(where: { supplier: { name_contains: "TechCorp" }, reviews_some: { rating_gte: 4 } }) {
+    id
+    name
+  }
+}
+
+query {
+  shipments(where: { status_in: ["IN_TRANSIT", "DELAYED"], updatedAt_gte: "2025-10-20" }) {
+    id
+    trackingNumber
+  }
+}
+
+query {
+  timeSeriesData(where: { metric_eq: "temperature", timestamp_gte: "2025-10-01T00:00:00Z", timestamp_lte: "2025-10-29T23:59:59Z" }) {
+    timestamp
+    value
+  }
+}
+
+query {
+  telemetries(
+    where: {
+      name: { eq: "Modem 2" }
+      time: { gte: "2025-06-26T08:00:00Z", lte: "2025-06-26T10:00:00Z" }
+      fields_some: {
+        name: { eq: "RxCnSignalQuantity" }
+        value_gte: 30
+      }
+    }
+  ) {
+    name
+    time
+    fields(where: { name: { eq: "RxCnSignalQuantity" } }) {
+      name
+      value
+    }
+  }
+}
+
+query {
+  users(
+    where: {
+      roles_some: { name_eq: "Admin" }
+      createdAt: { gte: "2025-01-01" }
+      location: { eq: "Berlin" }
+    }
+  ) {
+    id
+    name
+    roles(where: { name_eq: "Admin" }) {
+      name
+    }
+  }
+}
+
+query {
+  orders(
+    where: {
+      total_gte: 100
+      createdAt: { gte: "2025-09-01", lte: "2025-09-30" }
+      items_some: { product: { price_lte: 500 } }
+    }
+  ) {
+    id
+    total
+    items {
+      product {
+        id
+        name
+        price
+      }
+    }
+  }
+}
+
+query {
+  weather(
+    where: {
+      city_eq: "Istanbul"
+      recordedAt: { gte: "2025-05-01", lte: "2025-05-31" }
+    }
+  ) {
+    city
+    recordedAt
+    temperature
+  }
+}
+
+query {
+  devices(
+    where: {
+      name_eq: "Sensor A"
+      metrics_some: { name_eq: "temperature", value_gte: 75 }
+      timestamp: { gte: "2025-10-01T00:00:00Z" }
+    }
+  ) {
+    id
+    name
+    metrics(where: { name_eq: "temperature" }) {
+      timestamp
+      value
+    }
+  }
+}
+
+query {
+  customers(
+    where: {
+      orders_some: {
+        createdAt: { gte: "2025-06-01", lte: "2025-06-30" }
+        items_some: { product: { category_eq: "Electronics", price_lte: 1000 } }
+      }
+    }
+  ) {
+    id
+    name
+    orders(where: { createdAt_gte: "2025-06-01" }) {
+      id
+      createdAt
+      items {
+        product {
+          name
+          category
+          price
+        }
+      }
+    }
+  }
+}
+
+query {
+  activities(
+    where: {
+      userId_eq: 123
+      activityType_eq: "login"
+      occurredAt: { gte: "2025-10-01T00:00:00Z", lte: "2025-10-30T23:59:59Z" }
+    }
+  ) {
+    id
+    userId
+    activityType
+    occurredAt
+  }
+}
+
+query {
+  timeseries(
+    where: {
+      metric_eq: "cpu_usage"
+      timestamp: { gte: "2025-10-01T00:00:00Z", lte: "2025-10-30T23:59:59Z" }
+    }
+  ) {
+    timestamp
+    value
+  }
+}
+
+query {
+  promotions(
+    where: {
+      discountPercentage_gte: 20
+      validUntil: { gte: "2025-12-31" }
+      applicableProducts_some: { price_lte: 500 }
+      applicableTo_some: { city_eq: "Istanbul" }
+    }
+  ) {
+    id
+    discountPercentage
+    applicableProducts {
+      name
+      price
+    }
+  }
+}
+
+query {
+  networkTraffic(
+    where: {
+      source_eq: "192.168.1.1"
+      destination_eq: "192.168.1.2"
+      timestamp: { gte: "2025-10-01T00:00:00Z", lte: "2025-10-15T23:59:59Z" }
+    }
+  ) {
+    id
+    source
+    destination
+    timestamp
+    bytesTransferred
+  }
+}
+
+query {
+  stocks(
+    where: {
+      symbol_eq: "AAPL"
+      timestamp: { gte: "2025-09-01", lte: "2025-09-30" }
+      openPrice_gte: 140
+    }
+  ) {
+    id
+    symbol
+    timestamp
+    openPrice
+    closePrice
+  }
+}
+
+query {
+  devices(
+    where: {
+      name_eq: "Sensor B"
+      status_eq: "active"
+      lastUpdated: { gte: "2025-09-01" }
+    }
+  ) {
+    id
+    name
+    status
+    lastUpdated
+  }
+}
+
+query {
+  videos(
+    where: {
+      id_eq: 987
+      comments_some: {
+        user: { name_eq: "John Doe" }
+        createdAt: { gte: "2025-10-01" }
+      }
+    }
+  ) {
+    id
+    title
+    comments(where: { createdAt_gte: "2025-10-01" }) {
+      id
+      text
+      user {
+        name
+      }
+    }
+  }
+}
+
+query {
+  sensors(
+    where: {
+      name_eq: "Temperature Sensor"
+      readings_some: {
+        value_gte: 70
+        timestamp: { gte: "2025-07-01T00:00:00Z", lte: "2025-07-31T23:59:59Z" }
+      }
+    }
+  ) {
+    id
+    name
+    readings(where: { value_gte: 70 }) {
+      timestamp
+      value
+    }
+  }
+}
+
+query {
+  blogs(
+    where: {
+      category_eq: "Technology"
+      author: { name_eq: "Jane Smith" }
+      publishedAt: { gte: "2025-01-01" }
+    }
+  ) {
+    id
+    title
+    category
+    author {
+      name
+    }
+  }
+}
+
+query {
+  sales(
+    where: {
+      amount_gte: 500
+      customer: { country_eq: "USA" }
+      date: { gte: "2025-10-01", lte: "2025-10-15" }
+    }
+  ) {
+    id
+    amount
+    date
+    customer {
+      name
+      country
+    }
+  }
+}
